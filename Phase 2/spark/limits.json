@@ -1,0 +1,37 @@
+{
+  "vibration_mm_s": {
+    "side": "high",
+    "median": 2.454,
+    "limit": 3.591
+  },
+  "motor_temp_c": {
+    "side": "high",
+    "median": 75.68,
+    "limit": 85.47
+  },
+  "oil_pressure_kpa": {
+    "side": "low",
+    "median": 222.9,
+    "limit": 192.89
+  },
+  "days_since_maintenance": {
+    "side": "high",
+    "median": 13.4,
+    "limit": 55.9
+  },
+  "needle_changes_7d": {
+    "side": "high",
+    "median": 2.0,
+    "limit": 5.0
+  },
+  "motor_current_a": {
+    "side": "high",
+    "median": 3.163,
+    "limit": 3.726
+  },
+  "noise_db": {
+    "side": "high",
+    "median": 75.39,
+    "limit": 80.42
+  }
+}

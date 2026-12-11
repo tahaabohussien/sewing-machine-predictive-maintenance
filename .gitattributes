@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Spark checks the model files against .crc checksums: line endings must never change
+"Phase 2/model/**" -text
+*.csv.gz binary
+*.pdf binary
+*.png binary
